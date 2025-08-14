@@ -1,0 +1,7 @@
+.DS_Store
+# python项目
+__pycache__/
+# 环境变量
+.env
+# 日志
+logs/
